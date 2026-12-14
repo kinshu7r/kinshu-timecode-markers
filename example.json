@@ -1,0 +1,13 @@
+{
+  "fps": 25,
+  "markers": [
+    {
+      "frame": 1501,
+      "label": "Reveal"
+    },
+    {
+      "frame": 24,
+      "label": "Hook"
+    }
+  ]
+}
